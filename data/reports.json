@@ -1,0 +1,50 @@
+[
+  {
+    "id": "daily_yield_report",
+    "name": "Daily Yield Report",
+    "url": "https://reports.company.com/daily-yield",
+    "description": "Shows daily production yield statistics and metrics"
+  },
+  {
+    "id": "weekly_sales_summary",
+    "name": "Weekly Sales Summary",
+    "url": "https://reports.company.com/weekly-sales",
+    "description": "Weekly sales performance overview and trends"
+  },
+  {
+    "id": "monthly_inventory_status",
+    "name": "Monthly Inventory Status",
+    "url": "https://reports.company.com/inventory",
+    "description": "Current inventory levels and stock movements"
+  },
+  {
+    "id": "quarterly_financial_report",
+    "name": "Quarterly Financial Report",
+    "url": "https://reports.company.com/financial-quarterly",
+    "description": "Quarterly financial statements and analysis"
+  },
+  {
+    "id": "annual_production_review",
+    "name": "Annual Production Review",
+    "url": "https://reports.company.com/production-annual",
+    "description": "Yearly production performance summary"
+  },
+  {
+    "id": "customer_analytics_dashboard",
+    "name": "Customer Analytics Dashboard",
+    "url": "https://reports.company.com/customer-analytics",
+    "description": "Customer behavior insights and analytics"
+  },
+  {
+    "id": "marketing_campaign_results",
+    "name": "Marketing Campaign Results",
+    "url": "https://reports.company.com/marketing",
+    "description": "Marketing campaign performance data"
+  },
+  {
+    "id": "supply_chain_overview",
+    "name": "Supply Chain Overview",
+    "url": "https://reports.company.com/supply-chain",
+    "description": "Supply chain metrics and delivery status"
+  }
+]

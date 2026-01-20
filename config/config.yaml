@@ -1,0 +1,25 @@
+# Offline Voice-Controlled AI Report Navigator Configuration
+
+voice:
+  sample_rate: 16000
+  chunk_size: 4000
+  vosk_model_path: "./models/vosk"
+
+wake_word:
+  enabled: true
+  model_path: "./models/porcupine/hey-navigator_en_mac_v3_0_0.pvn"
+  sensitivity: 0.7
+
+embedding:
+  model_name: "all-MiniLM-L6-v2"
+  device: "cpu"
+
+database:
+  chroma_path: "./data/chroma_db"
+  collection_name: "reports"
+
+reports:
+  data_file: "./data/reports.json"
+
+matching:
+  min_confidence: 0.7

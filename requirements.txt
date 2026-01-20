@@ -1,0 +1,30 @@
+# Offline Voice-Controlled AI Report Navigator
+# Dependencies for Raspberry Pi voice-controlled report navigation
+
+# Wake Word Detection
+pvporcupine>=2.2.0
+
+# Speech-to-Text (Offline)
+vosk>=0.3.45
+
+# Embeddings for Semantic Search
+sentence-transformers>=2.2.2
+torch>=2.0.0
+
+# Vector Database
+chromadb>=0.4.18
+
+# Audio Input
+sounddevice>=0.4.6
+numpy>=1.24.0
+
+# Configuration
+pyyaml>=6.0
+python-dotenv>=1.0.0
+
+# Browser Control (cross-platform)
+webbrowser>=0.0.0
+
+# Utilities
+tqdm>=4.65.0
+requests>=2.31.0
